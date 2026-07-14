@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Guess Word</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="game">
+
+
+<h1>GUESS WORD</h1>
+
+
+<h2 id="stage">STAGE 1</h2>
+
+
+<p id="description">
+Find the first word (4 letters)
+</p>
+
+
+
+<div id="board"></div>
+
+
+
+<input id="guess" placeholder="ENTER WORD">
+
+
+<button onclick="checkWord()">CHECK</button>
+
+
+<h3 id="message"></h3>
+
+
+</div>
+
+
+
+
+<div id="jumpscare">
+
+<img id="scareImage" src="jumpscare.png">
+
+
+<audio id="sound" src="jumpscare.mp3"></audio>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
